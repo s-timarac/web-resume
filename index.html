@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sofija's resume</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700&family=DM+Mono:wght@300;400;500&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="favicon.png" type="image/x-icon">
+</head>
+<body>
+<nav id="nav">
+  <div class="nav-logo">S.<em>T.</em></div>
+  <ul class="nav-links">
+    <li><a href="#about">About me</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+ 
+<!-- ═══ HERO ═══ -->
+<section id="hero">
+  <div class="hero-grid" id="heroGrid"></div>
+ 
+  <div class="typewriter-wrap">
+    <!-- Paper above typewriter -->
+    <div class="paper-strip">
+      <p class="paper-text">welcome!</p>
+      <div class="paper-lines">
+        <div class="paper-line"></div>
+        <div class="paper-line"></div>
+        <div class="paper-line"></div>
+      </div>
+    </div>
+ 
+    <!-- Typewriter SVG -->
+    <svg class="typewriter-svg" viewBox="0 0 260 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <!-- Body -->
+      <rect x="20" y="90" width="220" height="70" rx="6" fill="#4a0808"/>
+      <rect x="20" y="90" width="220" height="70" rx="6" fill="url(#bodyGrad)"/>
+      <defs>
+        <linearGradient id="bodyGrad" x1="20" y1="90" x2="240" y2="160" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stop-color="#7a1010"/>
+          <stop offset="100%" stop-color="#3a0606"/>
+        </linearGradient>
+        <linearGradient id="topGrad" x1="30" y1="80" x2="230" y2="100" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stop-color="#6b0f0f"/>
+          <stop offset="100%" stop-color="#4a0808"/>
+        </linearGradient>
+      </defs>
+ 
+      <!-- Top bar (platen area) -->
+      <rect x="30" y="80" width="200" height="22" rx="4" fill="url(#topGrad)"/>
+ 
+      <!-- Paper slot line -->
+      <rect x="50" y="91" width="160" height="3" rx="1" fill="#2a0404"/>
+ 
+      <!-- Platen roller -->
+      <rect x="40" y="84" width="180" height="10" rx="5" fill="#2a0404"/>
+      <rect x="40" y="84" width="180" height="4" rx="2" fill="#3a0808" opacity="0.6"/>
+ 
+      <!-- Paper guide clamps -->
+      <rect x="60" y="88" width="8" height="8" rx="1" fill="#1a0202"/>
+      <rect x="192" y="88" width="8" height="8" rx="1" fill="#1a0202"/>
+ 
+      <!-- Keyboard area -->
+      <rect x="35" y="118" width="190" height="34" rx="3" fill="#3a0606"/>
+ 
+      <!-- Key rows -->
+      <!-- Row 1: numbers -->
+      <g fill="#e8e0d0">
+        <rect x="40" y="122" width="12" height="10" rx="2"/>
+        <rect x="55" y="122" width="12" height="10" rx="2"/>
+        <rect x="70" y="122" width="12" height="10" rx="2"/>
+        <rect x="85" y="122" width="12" height="10" rx="2"/>
+        <rect x="100" y="122" width="12" height="10" rx="2"/>
+        <rect x="115" y="122" width="12" height="10" rx="2"/>
+        <rect x="130" y="122" width="12" height="10" rx="2"/>
+        <rect x="145" y="122" width="12" height="10" rx="2"/>
+        <rect x="160" y="122" width="12" height="10" rx="2"/>
+        <rect x="175" y="122" width="12" height="10" rx="2"/>
+        <rect x="190" y="122" width="12" height="10" rx="2"/>
+        <rect x="205" y="122" width="14" height="10" rx="2"/>
+      </g>
+      <!-- Row 2: QWERTY -->
+      <g fill="#e8e0d0">
+        <rect x="38" y="135" width="16" height="10" rx="2"/>
+        <rect x="57" y="135" width="12" height="10" rx="2"/>
+        <rect x="72" y="135" width="12" height="10" rx="2"/>
+        <rect x="87" y="135" width="12" height="10" rx="2"/>
+        <rect x="102" y="135" width="12" height="10" rx="2"/>
+        <rect x="117" y="135" width="12" height="10" rx="2"/>
+        <rect x="132" y="135" width="12" height="10" rx="2"/>
+        <rect x="147" y="135" width="12" height="10" rx="2"/>
+        <rect x="162" y="135" width="12" height="10" rx="2"/>
+        <rect x="177" y="135" width="12" height="10" rx="2"/>
+        <rect x="192" y="135" width="12" height="10" rx="2"/>
+        <rect x="207" y="135" width="14" height="10" rx="2"/>
+      </g>
+      <!-- Row 3: ASDF + spacebar -->
+      <g fill="#e8e0d0">
+        <rect x="42" y="148" width="12" height="10" rx="2"/>
+        <rect x="57" y="148" width="12" height="10" rx="2"/>
+        <rect x="72" y="148" width="12" height="10" rx="2"/>
+        <rect x="87" y="148" width="12" height="10" rx="2"/>
+        <rect x="102" y="148" width="12" height="10" rx="2"/>
+        <rect x="117" y="148" width="12" height="10" rx="2"/>
+        <rect x="132" y="148" width="12" height="10" rx="2"/>
+        <rect x="147" y="148" width="12" height="10" rx="2"/>
+        <rect x="162" y="148" width="12" height="10" rx="2"/>
+        <rect x="177" y="148" width="12" height="10" rx="2"/>
+        <rect x="192" y="148" width="28" height="10" rx="2"/>
+      </g>
+      <!-- Spacebar -->
+      <rect id="spacebar-key" x="80" y="161" width="100" height="9" rx="2" fill="#e8e0d0"/>
+ 
+      <!-- Left handle -->
+      <rect x="16" y="95" width="10" height="30" rx="3" fill="#4a0808"/>
+      <!-- Right knob -->
+      <circle cx="244" cy="110" r="8" fill="#3a0606"/>
+      <circle cx="244" cy="110" r="4" fill="#2a0404"/>
+ 
+      <!-- Type guide (center arch) -->
+      <path d="M100 96 Q130 78 160 96" stroke="#2a0404" stroke-width="2" fill="none"/>
+      <circle cx="130" cy="90" r="6" fill="#1a0202"/>
+      <circle cx="130" cy="90" r="3" fill="#4a0808"/>
+    </svg>
+  </div>
+ 
+  <div class="hero-title">
+    <h1>Sofija <em>Timarac</em></h1>
+    <p class="subtitle">Developer <span>·</span> UI Designer <span>·</span> Technical Support</p>
+  </div>
+ 
+  <div class="scroll-hint">
+    <span>Scroll</span>
+    <div class="scroll-line"></div>
+  </div>
+</section>
+ 
+<!--  ABOUT -->
+<section class="section" id="about">
+  <div class="section-inner">
+    <div class="section-label">01 / About</div>
+    <h2 class="section-heading">Who I <em>Am</em></h2>
+    <div class="about-grid">
+      <div class="about-text">
+        <p>A creative and technically-minded developer with a genuine love for building and developing things — from web apps, embedded systems and hardware, to clean, thoughtful user interfaces.</p>
+        <p>Currently studying Information Technology Engineering at Banjaluka College, I bring both the curiosity of someone who takes apart systems just to understand them, and the reliability of someone people actually turn to when something needs fixing.</p>
+        <p>Known for bridging the gap between the technical and the human, I do my best to be the person who can debug a console, coordinate a shift, and redesign a UI all in the same afternoon.</p>
+      </div>
+      <div class="about-aside">
+        <div class="aside-block">
+          <h4>Currently</h4>
+          <p>Information Technology student at Banjaluka College<br>
+          Banja Luka, Bosnia & Herzegovina</p>
+        </div>
+        <div class="aside-block">
+          <h4>Interests</h4>
+          <ul>
+            <li>Embedded systems (ESP32, Raspberry Pi)</li>
+            <li>UI/UX design &amp; traditional drawing</li>
+            <li>Virtualization (VMs)</li>
+            <li>Game development (Unity)</li>
+            <li>Computer viruses</li>
+          </ul>
+        </div>
+        <div class="aside-block">
+          <h4>Education</h4>
+          <p>Electrical Engineering High School, Banja Luka<br>
+          <em style="font-style:italic;color:var(--red);font-size:11px;">Graduated 2025</em></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+ 
+<!--  EXPERIENCE  -->
+<section class="section" id="experience">
+  <div class="section-inner">
+    <div class="section-label">02 / Experience</div>
+    <h2 class="section-heading">Where I've <em>Worked</em></h2>
+ 
+    <div class="timeline">
+ 
+      <div class="timeline-entry">
+        <div class="entry-meta">
+          <span class="entry-title">Shift Observer &amp; Stream Coordinator</span>
+          <span class="entry-date">Dec 2024 – Dec 2025</span>
+        </div>
+        <div class="entry-company"><a href="https://drafted.gg" target="_blank">Drafted.gg</a> — Part-time</div>
+        <ul class="entry-bullets">
+          <li>Led and coordinated on-shift operations at a competitive gaming &amp; live-streaming venue</li>
+          <li>Provided immediate on-site technical support for PCs and PS5 consoles, minimising downtime</li>
+          <li>Coordinated live stream productions for game matches — managing timing, feeds, and broadcast logistics</li>
+          <li>Built strong working relationships across the team; consistently the go-to person for both tech problems and keeping the energy right</li>
+        </ul>
+      </div>
+ 
+      <div class="timeline-entry">
+        <div class="entry-meta">
+          <span class="entry-title">Freelance Web Developer</span>
+          <span class="entry-date">2024</span>
+        </div>
+        <div class="entry-company">Hram Project Gradnja — Banja Luka</div>
+        <ul class="entry-bullets">
+          <li>Built a company website from scratch using HTML, CSS, and JavaScript</li>
+          <li>Integrated the contact form with Google Sheets via Apps Script — all submissions route automatically into a structured table</li>
+          <li>Delivered a responsive website (temporarily hosted on my personal github): <a href="https://github.com/s-timarac/izradakupola" target="_blank" style="color:var(--red);">izradakupola</a></li>
+        </ul>
+      </div>
+ 
+      <div class="timeline-entry">
+        <div class="entry-meta">
+          <span class="entry-title">Technical &amp; Software Maintenance</span>
+          <span class="entry-date">2022 – 2025</span>
+        </div>
+        <div class="entry-company">Timarac Project Engineering Office</div>
+        <ul class="entry-bullets">
+          <li>Ongoing 3+ year technical support role for an architectural/engineering firm</li>
+          <li>Firmware updates, driver management, OS maintenance, and CAD/sketching software upgrades</li>
+        </ul>
+      </div>
+ 
+      <div class="timeline-entry">
+        <div class="entry-meta">
+          <span class="entry-title">Website Redesign</span>
+          <span class="entry-date">2024</span>
+        </div>
+        <div class="entry-company"><a href="https://sahklubbanjaluka.com/" target="_blank">Šah Klub Banja Luka</a></div>
+        <ul class="entry-bullets">
+          <li>Redesigned and modernised the public-facing website for a local chess club</li>
+        </ul>
+      </div>
+ 
+    </div>
+  </div>
+</section>
+ 
+<!-- PROJECTS -->
+<section class="section" id="projects">
+  <div class="section-inner">
+    <div class="section-label">03 / Projects</div>
+    <h2 class="section-heading">What I've <em>Built</em></h2>
+ 
+    <div class="projects-grid">
+      <div class="project-card">
+        <div class="project-number">PROJECT — 001</div>
+        <div class="project-name">Notes App</div>
+        <div class="project-desc">A full-stack sticky notes web application. React frontend, ASP.NET Core MVC with Razor backend, and a SQL database: end-to-end from UI to data persistence. Everyone gets a personal, private note-taking space. </div>
+        <div class="project-tags">
+          <span class="tag">React</span>
+          <span class="tag">ASP.NET Core</span>
+          <span class="tag">C#</span>
+          <span class="tag">SQL</span>
+          <span class="tag">Razor</span>
+        </div>
+        <a class="project-link" href="https://github.com/s-timarac/notes-app" target="_blank">View on GitHub →</a>
+      </div>
+ 
+      <div class="project-card">
+        <div class="project-number">PROJECT — 002</div>
+        <div class="project-name">Hram Project Gradnja</div>
+        <div class="project-desc">Company website built from scratch with a Google Sheets-connected contact form. All form submissions automatically populate a structured spreadsheet.</div>
+        <div class="project-tags">
+          <span class="tag">HTML</span>
+          <span class="tag">CSS</span>
+          <span class="tag">JavaScript</span>
+          <span class="tag">Google Apps Script</span>
+        </div>
+        <a class="project-link" href="https://github.com/s-timarac/izradakupola" target="_blank">View on GitHub →</a>
+      </div>
+ 
+      <div class="project-card">
+        <div class="project-number">PROJECT — 003</div>
+        <div class="project-name">Chess Club Redesign</div>
+        <div class="project-desc">Full redesign and modernisation of the Šah Klub Banja Luka public website — cleaner layout, improved usability and responsiveness. I refreshed visual identity, without steering away from the original branding and faithfulness.</div>
+        <div class="project-tags">
+          <span class="tag">Web Design</span>
+          <span class="tag">WordPress</span>
+          <span class="tag">UI/UX</span>
+        </div>
+        <a class="project-link" href="https://sahklubbanjaluka.com/" target="_blank">Visit Site →</a>
+      </div>
+
+      <div class="project-card">
+        <div class="project-number">PROJECT — 003</div>
+        <div class="project-name">Chess Club Redesign</div>
+        <div class="project-desc">Full redesign and modernisation of the Šah Klub Banja Luka public website — cleaner layout, improved usability and responsiveness. I refreshed visual identity, without steering away from the original branding and faithfulness.</div>
+        <div class="project-tags">
+          <span class="tag">Web Design</span>
+          <span class="tag">WordPress</span>
+          <span class="tag">UI/UX</span>
+        </div>
+        <a class="project-link" href="https://sahklubbanjaluka.com/" target="_blank">Visit Site →</a>
+      </div>
+    </div>
+    <br> <br>
+    <div class="section-label" id="special">...and many more coming soon!</div>
+  </div>
+</section>
+ 
+<!--  SKILLS  -->
+<section class="section" id="skills">
+  <div class="section-inner">
+    <div class="section-label">04 / Skills</div>
+    <h2 class="section-heading">What I <em>Know</em></h2>
+ 
+    <div class="skills-grid">
+      <div class="skill-group">
+        <h4>Languages</h4>
+        <div class="skill-list">
+          <span class="skill-pill main">C#</span>
+          <span class="skill-pill main">JavaScript</span>
+          <span class="skill-pill">C</span>
+          <span class="skill-pill">C++</span>
+          <span class="skill-pill">HTML/CSS</span>
+          <span class="skill-pill">PHP</span>
+          <span class="skill-pill">SQL</span>
+        </div>
+      </div>
+ 
+      <div class="skill-group">
+        <h4>Frameworks &amp; Tools</h4>
+        <div class="skill-list">
+          <span class="skill-pill main">React</span>
+          <span class="skill-pill main">ASP.NET Core</span>
+          <span class="skill-pill">Unity</span>
+          <span class="skill-pill">WordPress</span>
+          <span class="skill-pill">MySQL</span>
+          <span class="skill-pill">Git</span>
+          <span class="skill-pill">Canva</span>
+        </div>
+      </div>
+ 
+      <div class="skill-group">
+        <h4>Hardware &amp; Embedded</h4>
+        <div class="skill-list">
+          <span class="skill-pill main">ESP32</span>
+          <span class="skill-pill main">Raspberry Pi 4</span>
+          <span class="skill-pill">PC Building</span>
+          <span class="skill-pill">3D Printing</span>
+          <span class="skill-pill">Firmware</span>
+        </div>
+      </div>
+ 
+      <div class="skill-group">
+        <h4>Soft Skills</h4>
+        <div class="skill-list">
+          <span class="skill-pill">Creative Problem-Solving</span>
+          <span class="skill-pill">Team Coordination</span>
+          <span class="skill-pill">UI Design Sensibility</span>
+          <span class="skill-pill">Traditional Drawing</span>
+          <span class="skill-pill">Reliable &amp; Organised</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+ 
+<!--  EDUCATION  -->
+<section class="section" id="education">
+  <div class="section-inner">
+    <div class="section-label">05 / Background</div>
+    <h2 class="section-heading">Education &amp; <em>Training</em></h2>
+ 
+    <div class="edu-grid">
+      <div>
+        <p style="font-family:'DM Mono',monospace;font-size:9px;letter-spacing:0.2em;text-transform:uppercase;color:var(--red);margin-bottom:16px;">Education</p>
+        <div class="edu-entries">
+          <div class="edu-entry">
+            <h4>Banjaluka College</h4>
+            <p class="edu-sub">Computer Science</p>
+            <p class="edu-date">2025 – Present</p>
+          </div>
+          <div class="edu-entry">
+            <h4>High School of Electrical Engineering</h4>
+            <p class="edu-sub">Banja Luka</p>
+            <p class="edu-date">Graduated 2025</p>
+          </div>
+          <div class="edu-entry">
+            <h4>Itgenio Coding School</h4>
+            <p class="edu-sub">Unity Game Development (C#)</p>
+            <p class="edu-sub">Programming in C++</p>
+            <p class="edu-sub">Programming in C#</p>
+            <p class="edu-sub">WinForms basics</p>
+            <p class="edu-date">2018 – 2020</p>
+          </div>
+        </div>
+      </div>
+ 
+      <div>
+        <p style="font-family:'DM Mono',monospace;font-size:9px;letter-spacing:0.2em;text-transform:uppercase;color:var(--red);margin-bottom:16px;">Traineeships</p>
+        <div class="edu-entries">
+          <div class="edu-entry">
+            <a href="http://infocom.ba" target="_blank" style="text-decoration: none;">
+              <h4>Infocom Computers</h4>
+            </a>
+            <p class="edu-sub">PC Building &amp; Hardware Assembly</p>
+            <p class="edu-date">Banja Luka</p>
+          </div>
+          <div class="edu-entry">
+            <a href="https://wmta-edu.com/eng/home-page/" target="_blank" style="text-decoration: none;">
+              <h4>WMTA Banja Luka</h4>
+            </a>
+            <p class="edu-sub">Architectural floor plan design in Corpus; 3D printing workshop</p>
+            <p class="edu-date">Banja Luka</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+ 
+<!-- CONTACT -->
+<section id="contact">
+  <div class="contact-inner">
+    <div class="section-label" style="justify-content:center;margin-bottom:16px;color: rgb(223, 59, 59);">06 / Contact</div>
+    <h2>Let's <em>Connect</em></h2>
+    <p id="deblja">Open to opportunities, collaborations, and interesting problems.</p>
+    <div class="contact-links">
+      <a href="https://github.com/s-timarac" class="contact-link" target="_blank">
+        ⌥ GitHub
+      </a>
+      <a href="https://linkedin.com/in/sofija-timarac" class="contact-link" target="_blank">
+        ↗ LinkedIn
+      </a>
+      <a href="Sofija Timarac-Resume.pdf" download class="contact-link">
+        ↓ Download CV
+      </a>
+    </div>
+    <p class="copyright">© 2026 Sofija Timarac — Banja Luka, Bosnia & Herzegovina</p>
+    <p class="fontsused">Fonts used: DM Mono, Playfair Display</p>
+  </div>
+</section>
+
+    <script src="script.js"></script>
+</body>
+</html>
